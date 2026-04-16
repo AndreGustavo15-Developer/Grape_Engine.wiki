@@ -42,6 +42,7 @@ Key concepts:
 * [[Architecture]]
 * [[Core System]]
 * [[Game Loop]]
+* [[Execution Model]]
 * [[ECS Model]]
 * [[Scene System]]
 * [[Event System]]
